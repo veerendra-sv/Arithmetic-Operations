@@ -1,0 +1,63 @@
+index.css
+————-
+
+html, body{
+    margin: 0;
+    height: 100%;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 10pt;
+    background: #f2f4f6;
+}
+:focus{
+    outline: none;
+}
+section{
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+section .panel{
+    height: 350px;
+    width: 300px;
+    background: white ;
+    box-shadow: 0 10px 20px #ccc;
+    border-radius: 10px;
+    padding: 20px;
+
+    display: flex;
+    flex-direction: column;
+}
+section .panel .caption{
+    margin-top: 10px;
+    margin-bottom: 5px;
+}
+section .panel input{
+    height: 30px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+section .panel .operators{
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+section .panel .operators button{
+    width: 40px;
+    height: 30px;
+    background: dodgerblue;
+    color: white;
+    cursor: pointer;
+    border: none;
+    border-radius: 4px;
+}
+section .panel .operators button:hover{
+    background: blue;
+}
+section .panel .result{
+    text-align: center;
+    font-size: 14pt;
+    font-weight: bold;
+    margin-top: 30px;
+}
